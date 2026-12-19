@@ -196,6 +196,7 @@ export const ZH: Record<string, string> = {
   'Layout "{}" saved': '布局“{}”已保存',
   'Keep the selected bones as a selection set': '将所选骨骼保存为选择集',
   'Select set: {}': '选中选择集：{}',
+  'Fire the event: {}': '触发事件：{}',
   'Selection sets': '选择集',
   'Selection set': '选择集',
   'Name for the selected bones': '所选骨骼的名称',

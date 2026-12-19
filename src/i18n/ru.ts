@@ -208,6 +208,7 @@ export const RU: Record<string, string> = {
   'Layout "{}" saved': 'Раскладка «{}» сохранена',
   'Keep the selected bones as a selection set': 'Запомнить выбранные кости как набор выделения',
   'Select set: {}': 'Выбрать набор: {}',
+  'Fire the event: {}': 'Вызвать событие: {}',
   'Selection sets': 'Наборы выделения',
   'Selection set': 'Набор выделения',
   'Name for the selected bones': 'Название для выбранных костей',

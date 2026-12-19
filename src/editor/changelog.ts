@@ -14,6 +14,19 @@ export interface Release {
 
 export const CHANGELOG: Release[] = [
   {
+    version: '1.7.2',
+    date: '2026-12-19',
+    en: [
+      'Events (the signals a game catches on a frame, like the events of Spine) are easier to find: the Events section with its plus button is in the tree even in an empty project, and Ctrl+K has New event and Fire the event: name (type "frame event" or "event"). The diamond next to an event in the tree puts it on the timeline at the playhead.',
+    ],
+    ru: [
+      'События (сигналы, которые игра ловит на кадре, как events в Spine) найти проще: раздел «События» с кнопкой «плюс» есть в дереве даже в пустом проекте, а в Ctrl+K появились «Новое событие» и «Вызвать событие: имя» (можно набрать «frame event» или «event»). Ромб рядом с событием в дереве ставит его на шкалу времени в текущем кадре.',
+    ],
+    zh: [
+      '事件（游戏在某一帧捕获的信号，类似 Spine 的 events）更容易找到：即使是空项目，树中也有带加号按钮的“事件”栏；Ctrl+K 里新增“新建事件”和“触发事件：名称”（可输入 frame event 或 event）。树中事件旁的菱形按钮会把它放到时间轴的播放头处。',
+    ],
+  },
+  {
     version: '1.7.1',
     date: '2026-12-10',
     en: [
